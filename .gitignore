@@ -1,0 +1,15 @@
+# Ignorar ambiente virtual e cache
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Ignorar dados locais (Regra de Ouro da Engenharia de Dados)
+data/
+
+# Ignorar banco de dados do MLflow local
+mlruns/
+mlflow.db
+
+# Ignorar arquivos do sistema
+.DS_Store   
